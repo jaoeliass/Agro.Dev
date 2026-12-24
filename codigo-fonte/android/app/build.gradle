@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.com.campoclaro.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'br.com.campoclaro.app'
+        minSdk 24
+        targetSdk 32
+        versionCode 34
+        versionName '2.8.15'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
