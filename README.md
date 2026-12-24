@@ -29,7 +29,7 @@ do curso de Análise e Desenvolvimento de Sistemas.
 
 ## Aplicação extensionista
 
-O projeto foi aplicado na empresa JSF Florestais, em Grajaú/MA,
+O projeto foi aplicado na empresa JSF Florestais, em Bertolínia - PI,
 com participação de duas pessoas que utilizarão a solução.
 
 ## Download
